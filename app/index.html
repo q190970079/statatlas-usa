@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StatAtlas USA — The United States in Numbers</title>
+<meta name="description" content="Population, economy and every state — the headline figures for America, drawn from the Census Bureau, the BEA, the BLS, the CDC and the Treasury.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="#/"><span class="mark" aria-hidden="true">&#9670;</span> StatAtlas <b>USA</b></a>
+    <p class="tagline">Every number about America, in one place.</p>
+  </div>
+  <nav class="navwrap" aria-label="Sections">
+    <div class="wrap nav" id="nav">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/states" data-route="states">States</a>
+      <a href="#/sources" data-route="sources">Sources &amp; Method</a>
+    </div>
+  </nav>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="wrap foot">
+  <p>Figures: U.S. Census Bureau &middot; Bureau of Economic Analysis &middot; Bureau of Labor Statistics &middot; CDC/NCHS &middot; U.S. Treasury. Reference year 2024 unless stated. StatAtlas USA is an independent guide and is not affiliated with any government agency.</p>
+  <p><a href="#/sources">Methodology &amp; sources</a></p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
